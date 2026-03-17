@@ -1,0 +1,13 @@
+@import "tailwindcss";
+body
+{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:"noto sans jp" ,sans-serif;
+
+}
+
+.font-h2{
+    font-family:"inperial script", cursive;
+}
